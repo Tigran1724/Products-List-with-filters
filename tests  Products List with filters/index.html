@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ապրանքների ցանկ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ապրանքներ</h1>
+
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="">Բոլոր կատեգորիաները</option>
+        <option value="electronics">Էլեկտրոնիկա</option>
+        <option value="clothes">Հագուստ</option>
+      </select>
+
+      <select id="priceFilter">
+        <option value="">Բոլոր գները</option>
+        <option value="0-50">0–50</option>
+        <option value="50-100">50–100</option>
+        <option value="100-1000">100+</option>
+      </select>
+    </div>
+
+   
+    <div id="productsGrid" class="grid"></div>
+
+   
+    <div class="pagination">
+      <button id="prevBtn">« Նախորդ</button>
+      <span id="pageInfo">1 / 2</span>
+      <button id="nextBtn">Հաջորդ »</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
